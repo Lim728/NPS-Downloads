@@ -2,7 +2,9 @@
 
 Lim728 为 NotchPeninsula 开发的插件安装包与历史版本。
 
-此仓库仅用于分发插件。插件的详细介绍及更新记录请访问[个人展示网站](https://profile.nps.limxia.top)。
+此仓库用于插件分发及问题反馈。插件的详细介绍及更新记录请访问[个人展示网站](https://profile.nps.limxia.top)。
+
+[问题反馈](#问题反馈) · [全部发布记录](https://github.com/Lim728/NPS-Downloads/releases)
 
 ## AI CLI Notifier
 
@@ -25,3 +27,12 @@ Lim728 为 NotchPeninsula 开发的插件安装包与历史版本。
 如果尚无对应发布记录或安装包，请等待文件上传，或前往 NPS 插件市场。GitHub 版本由开发者直接发布，并非市场审核状态的证明。
 
 [查看全部发布记录](https://github.com/Lim728/NPS-Downloads/releases)
+
+## 问题反馈
+
+如果使用插件时遇到 Bug、兼容性问题，或有功能建议，欢迎通过 GitHub Issues 反馈。
+
+- [查看已有反馈](https://github.com/Lim728/NPS-Downloads/issues)，避免重复提交同一个问题。
+- [提交新的反馈](https://github.com/Lim728/NPS-Downloads/issues/new/choose)，选择 Bug 反馈或功能建议模板。
+
+反馈时请注明具体插件、插件版本、NPS 版本及问题表现；如需要，可附上已遮挡隐私信息的截图或日志。请勿公开账号凭证、API Key、个人资料或其他敏感信息。
