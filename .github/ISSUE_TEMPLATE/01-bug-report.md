@@ -1,7 +1,7 @@
 ---
-name: "Bug 反馈"
+name: "故障反馈"
 about: "报告插件异常、兼容性问题或功能失效"
-title: "[Bug] "
+title: "[故障] "
 labels: "bug"
 ---
 
